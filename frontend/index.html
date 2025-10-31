@@ -1,45 +1,36 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>FitBot — Health Chat</title>
-  <!-- Tailwind CDN for rapid styling -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body class="bg-gradient-to-b from-white via-slate-50 to-sky-50 min-h-screen flex items-center justify-center p-4">
-  <div class="w-full max-w-3xl bg-white rounded-2xl shadow-lg overflow-hidden grid grid-cols-1 md:grid-cols-3">
-    <!-- Left: Info / Hero -->
-    <div class="p-6 md:col-span-1 bg-gradient-to-b from-indigo-600 to-sky-500 text-white">
-      <h1 class="text-2xl font-bold mb-2">FitBot</h1>
-      <p class="text-sm opacity-90 mb-4">Your friendly assistant for simple exercises & posture tips.</p>
-      <ul class="text-sm space-y-2">
-        <li>• Neck, back, eye tips</li>
-        <li>• Quick home exercises</li>
-        <li>• Safety note & reminders</li>
-      </ul>
-      <div class="mt-6 text-sm opacity-80">
-        <strong>Tip:</strong> Keep queries short like: "My neck hurts after studying".
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitBot</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="chat-container">
+      <div class="header">
+        <img src="image.png" alt="FitBot Icon" class="bot-icon" />
+        <h1>FitBot</h1>
+        <p>Your friendly assistant for simple exercises & posture tips.</p>
+      </div>
+
+      <div class="chat-box" id="chat-box">
+        <div class="bot-message">
+          👋 Hi! I’m <b>FitBot</b>. Ask me about neck, back, eye care, or simple exercises.
+        </div>
+      </div>
+
+      <div class="input-area">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Type your message..."
+          autocomplete="off"
+        />
+        <button id="send-btn">Send</button>
       </div>
     </div>
 
-    <!-- Right: Chat -->
-    <div class="md:col-span-2 flex flex-col">
-      <div id="chat-window" class="flex-1 p-6 overflow-y-auto space-y-4" style="height:520px;">
-        <!-- messages will appear here -->
-      </div>
-
-      <div class="p-4 border-t bg-white">
-        <form id="chat-form" class="flex gap-3">
-          <input id="message-input" autocomplete="off" placeholder="Describe your problem (e.g., 'My eyes hurt')" class="flex-1 rounded-xl border px-4 py-3 focus:outline-none focus:ring" />
-          <button id="send-btn" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-xl">Send</button>
-        </form>
-        <div id="status" class="text-xs text-gray-500 mt-2"></div>
-      </div>
-    </div>
-  </div>
-
-  <script src="main.js"></script>
-</body>
+    <script src="main.js"></script>
+  </body>
 </html>
